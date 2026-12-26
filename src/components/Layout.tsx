@@ -183,6 +183,16 @@ export function Layout() {
             © 2026 Signet · an independent demonstration built on Primus zkTLS. Demo proofs are
             local simulations signed by a public demo key and carry no real-world trust.
           </p>
+          <p>
+            Developer: <strong>Hasinur</strong> · X:{" "}
+            <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+              @hasinur1995
+            </a>{" "}
+            · GitHub:{" "}
+            <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+              github.com/hrk1415
+            </a>
+          </p>
         </div>
       </footer>
     </div>
